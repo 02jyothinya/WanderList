@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WanderList - Travel Bucket List</title>
+
+    <link rel="stylesheet" href="WanderList.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>WanderList</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#categories">Categories</a>
+            <a href="#bucket-list">My Bucket List</a>
+        </nav>
+    </header>
+
+    <main>
+
+        
+<section id="home">
+
+    <h2>Your Next Adventure Awaits</h2>
+
+    <p>Discover beautiful places and save your dream destinations.</p>
+
+    <form class="search-form" role="search" aria-label="Search travel destinations">
+
+        <label for="destination-search">Search destinations</label>
+
+        <input
+            type="search"
+            id="destination-search"
+            name="destination"
+            placeholder="Where do you want to go?"
+        >
+
+        <button type="submit">Search</button>
+
+    </form>
+
+</section>
+
+
+        
+<section id="destinations">
+
+    <h2>Explore Destinations</h2>
+
+    <p class="section-description">
+        Discover amazing places around the world.
+    </p>
+
+    <div class="destination-container">
+
+        <!-- Bali -->
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600"
+                 alt="Beautiful tropical scenery in Bali">
+
+            <div class="card-content">
+                <span class="category">Beach</span>
+
+                <h3>Bali, Indonesia</h3>
+
+                <p>Explore tropical beaches and peaceful temples.</p>
+
+                <p class="budget">Estimated Budget: ₹35,000</p>
+
+                <a href="#" class="card-button">Explore More</a>
+            </div>
+        </article>
+
+        <!-- Paris -->
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600"
+                 alt="Eiffel Tower in Paris">
+
+            <div class="card-content">
+                <span class="category">City</span>
+
+                <h3>Paris, France</h3>
+
+                <p>Experience romantic streets and famous landmarks.</p>
+
+                <p class="budget">Estimated Budget: ₹80,000</p>
+
+                <a href="#" class="card-button">Explore More</a>
+            </div>
+        </article>
+
+        <!-- Switzerland -->
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600"
+                 alt="Beautiful mountain scenery">
+
+            <div class="card-content">
+                <span class="category">Mountains</span>
+
+                <h3>Switzerland</h3>
+
+                <p>Enjoy breathtaking mountains and scenic landscapes.</p>
+
+                <p class="budget">Estimated Budget: ₹1,20,000</p>
+
+                <a href="#" class="card-button">Explore More</a>
+            </div>
+        </article>
+
+        <!-- Maldives -->
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600"
+                 alt="Maldives tropical island">
+
+            <div class="card-content">
+                <span class="category">Island</span>
+
+                <h3>Maldives</h3>
+
+                <p>Relax beside crystal-clear waters and beaches.</p>
+
+                <p class="budget">Estimated Budget: ₹60,000</p>
+
+                <a href="#" class="card-button">Explore More</a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+        
+<section id="categories">
+
+    <h2>Explore By Category</h2>
+
+    <p class="section-description">
+        What kind of adventure are you dreaming of?
+    </p>
+
+    <div class="category-container">
+
+        <article class="category-card">
+            <div class="category-icon">🏝️</div>
+            <h3>Beach</h3>
+            <p>Relax by beautiful beaches.</p>
+        </article>
+
+        <article class="category-card">
+            <div class="category-icon">🏔️</div>
+            <h3>Mountains</h3>
+            <p>Discover breathtaking peaks.</p>
+        </article>
+
+        <article class="category-card">
+            <div class="category-icon">🏙️</div>
+            <h3>City</h3>
+            <p>Explore vibrant cities.</p>
+        </article>
+
+        <article class="category-card">
+            <div class="category-icon">🧗</div>
+            <h3>Adventure</h3>
+            <p>Experience exciting activities.</p>
+        </article>
+
+    </div>
+
+</section>
+
+       
+<section id="bucket-list">
+
+    <h2>My Travel Bucket List</h2>
+
+    <p class="section-description">
+        Your dream destinations, waiting to be explored.
+    </p>
+
+    <div class="bucket-container">
+
+        <article class="bucket-card">
+            <div class="bucket-icon">✈️</div>
+
+            <div class="bucket-content">
+                <h3>Kyoto, Japan</h3>
+                <p>Experience traditional Japanese culture.</p>
+                <span class="bucket-status">Wishlist</span>
+            </div>
+        </article>
+
+        <article class="bucket-card">
+            <div class="bucket-icon">🌊</div>
+
+            <div class="bucket-content">
+                <h3>Santorini, Greece</h3>
+                <p>Explore beautiful white and blue landscapes.</p>
+                <span class="bucket-status">Wishlist</span>
+            </div>
+        </article>
+
+        <article class="bucket-card">
+            <div class="bucket-icon">🌿</div>
+
+            <div class="bucket-content">
+                <h3>Kerala, India</h3>
+                <p>Enjoy peaceful backwaters and greenery.</p>
+                <span class="bucket-status visited">Visited</span>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+    <footer>
+        <p>© 2026 WanderList. Explore the world.</p>
+    </footer>
+
+</body>
+</html>
